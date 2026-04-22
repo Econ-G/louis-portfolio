@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOYB Options Analysis Tool | Louis Zhao</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Louis Zhao</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="credit-risk.html">Back to first project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-shell case-wrap">
+    <section class="case-hero">
+      <img src="assets/soyb.png" alt="SOYB options analysis chart">
+      <div class="case-content">
+        <p class="eyebrow">Derivatives</p>
+        <h1>SOYB Options Analysis Tool</h1>
+        <p class="lede">
+          A live trade-management tool built around Black-Scholes pricing, full Greeks, and
+          scheduled reporting. The project combines quantitative option analytics with practical
+          execution discipline for a real soybean ETF call position.
+        </p>
+        <div class="meta">
+          <span>Python</span>
+          <span>Black-Scholes</span>
+          <span>Greeks</span>
+          <span>Automation</span>
+          <span>HTML Dashboard</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div class="case-copy">
+        <div class="panel">
+          <h3>Problem</h3>
+          <p>
+            Build a structured framework for managing an options position without relying on
+            intuition alone. The system needed to price the option, track Greek exposure, define
+            actionable exit zones, and surface updates quickly during the trading day.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Method</h3>
+          <ul>
+            <li>Used Black-Scholes to compute theoretical price and full Greek sensitivity set.</li>
+            <li>Defined a six-factor exit score using delta linearity, gamma decay, theta drag, extrinsic value, and time pressure.</li>
+            <li>Generated a 21-point profit grid and scenario analysis across underlying price levels.</li>
+            <li>Automated three daily runs and delivered output through a phone-friendly HTML report synced with OneDrive.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Why it matters</h3>
+          <p>
+            This project ties quantitative modeling directly to trading behavior. It shows not just
+            that the option can be priced, but that the analytics can be turned into a disciplined
+            exit framework with real monitoring and reporting.
+          </p>
+        </div>
+      </div>
+
+      <div class="case-side">
+        <div class="panel">
+          <h3>Key metrics</h3>
+          <ul>
+            <li>Tracked a SOYB $25 call expiring 2026-05-15 with 10 contracts and $300 entry cost</li>
+            <li>Documented 104% ROI in project bullet bank</li>
+            <li>21-point underlying-price grid from $23 to $28 in $0.25 increments</li>
+            <li>Core exit zone identified at $25.00 to $26.00; best exit near $26.00 in sample run</li>
+            <li>Three automated runs per day: 9:40, 11:30, and 15:30 ET</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Relevant roles</h3>
+          <ul>
+            <li>Quant Analyst</li>
+            <li>Derivatives</li>
+            <li>Trading</li>
+            <li>Fintech / Risk Analytics</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Source files</h3>
+          <ul>
+            <li><a href="files/soyb-readme.md">Project overview</a></li>
+            <li><a href="files/soyb-resume-bullets.md">Existing bullet notes</a></li>
+            <li><a href="files/project-based-resume-bank.md">Resume project bank</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

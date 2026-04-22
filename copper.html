@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copper Market Intelligence | Louis Zhao</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Louis Zhao</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="energy.html">Next project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-shell case-wrap">
+    <section class="case-hero">
+      <img src="assets/copper.png" alt="Copper market scenario fan chart">
+      <div class="case-content">
+        <p class="eyebrow">Commodity Research</p>
+        <h1>Copper Market Intelligence</h1>
+        <p class="lede">
+          A macro-driven copper research workflow that combines factor modeling, scenario design,
+          and tail-risk monitoring. The goal was to turn public macro and market data into a
+          structured commodity view rather than a loose set of charts.
+        </p>
+        <div class="meta">
+          <span>Python</span>
+          <span>FRED</span>
+          <span>Yahoo Finance</span>
+          <span>Factor Regression</span>
+          <span>VaR / CVaR</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div class="case-copy">
+        <div class="panel">
+          <h3>Problem</h3>
+          <p>
+            Build a commodity research workflow that can explain what is driving copper, generate
+            explicit 12-month scenarios, and quantify whether the current market is pricing an
+            optimistic or cautious macro backdrop.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Method</h3>
+          <ul>
+            <li>Pulled copper, dollar, yields, VIX, and proxy asset-series data from FRED and Yahoo Finance.</li>
+            <li>Ran OLS factor regression with robust standard errors to quantify macro sensitivities.</li>
+            <li>Structured bull, base, and bear cases with explicit probabilities and target prices.</li>
+            <li>Measured volatility, drawdown, historical VaR/CVaR, and Monte Carlo risk to support desk-style monitoring.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Why it matters</h3>
+          <p>
+            The project shows the ability to move from macro narratives to explicit research output:
+            quantified driver relationships, scenario targets, and risk statistics that can support a
+            real market view.
+          </p>
+        </div>
+      </div>
+
+      <div class="case-side">
+        <div class="panel">
+          <h3>Key metrics</h3>
+          <ul>
+            <li>146 monthly observations from January 2014 to March 2026</li>
+            <li>Regression R-squared reported at 0.31</li>
+            <li>1% USD appreciation linked to 1.45% decline in copper prices</li>
+            <li>Scenario targets: $11,500/t bull, $9,500/t base, $8,000/t bear</li>
+            <li>Probability-weighted target: $9,625/t</li>
+            <li>23.6% long-run volatility, 30.6% current 30-day volatility, 33.5% max drawdown</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Relevant roles</h3>
+          <ul>
+            <li>Macro Research</li>
+            <li>Commodity Research</li>
+            <li>Market Risk</li>
+            <li>Sales &amp; Trading</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Source files</h3>
+          <ul>
+            <li><a href="files/copper-executive-summary.md">Executive summary</a></li>
+            <li><a href="files/copper-readme.md">Project README</a></li>
+            <li><a href="files/project-based-resume-bank.md">Resume project bank</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
